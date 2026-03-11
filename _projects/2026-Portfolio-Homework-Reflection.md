@@ -24,4 +24,4 @@ Another aspect I found valuable in Homework 5 was the clear step-by-step workflo
 
 Optional inline preview (works in most browsers):
 
-<embed src="{{ site.baseurl }}/assets/Heat_Transfer_Homework_5v0.pdf" type="application/pdf" width="100%" height="700px" />
+<embed src="{{ site.baseurl }}/assets/Heat_Transfer_Homework5_v1.pdf" type="application/pdf" width="100%" height="700px" />
