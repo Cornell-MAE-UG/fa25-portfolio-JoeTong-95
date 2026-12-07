@@ -43,7 +43,7 @@ The people affected by these incidents are, most obviously, first the passengers
 
 ### Practical Constraints
 
-In practice, engineers face heavy pressure on schedule and cost, and refusing a direct order in a company could have ended their careers. When the FAA delegated certification to the company delivering the product, the process blurred who was responsible for checking whether the product met the required standards. MCAS information was also spread across teams, so few engineers understood the whole risk, which made it much less likely that enough engineers would bring the matter to attention. These constraints partially explain the failure, but they do not excuse it, because the harm was the loss of human lives.
+In practice, engineers face heavy pressure on schedule and cost, and refusing a direct order in a company could have ended their careers. When the FAA delegated certification to the company delivering the product, the process makes who was responsible for checking whether the product met the required standards very unclear. MCAS information was also spread across teams during the design and the evaluation, and few engineers understood the whole risk in its full picture, which made it much less likely that enough engineers are aware and would bring the matter to attention. These partially explain the failure, but they cannot excuse it, because the harm was the loss of human lives, and live should always be the most highly evaluated and protected.
 
 ### How It Could Have Been Prevented
 
