@@ -31,7 +31,7 @@ Upon reading about this system, I learned that MCAS fired again every few second
 
 ### What the Key Terms Mean
 
-I would like to continue the discussion by defining several ethical terms. Safety, to Boeing, means meeting the standards agreed for these complex transportation designs. To the victims' families, it means not exposing people to avoidable danger. In this case, since air travel is so common, it is difficult to argue that anyone on the victims' side could have predicted the incidents. Compliance, to Boeing, means meeting the written rules; to the families, it means doing what is needed to protect lives beyond them, which in this case includes the pilots, who are also members of families. Accountability, to Boeing, means fixing the failure once it has been identified.
+To continue with the required analytical format, I propose the following for part of what key ethical terms mean to different parties. Safety, to Boeing, means meeting the standards agreed for these complex transportation designs. To the victims' families, it means acting as expected, with the least amount of predictable danger. In this case, since air travel is so common, it is difficult to argue that anyone on the victims' side could have predicted the incidents. Compliance, to Boeing, means meeting the written rules, and to the families, it means following what was agreed and designed to avoid as much danger as possible to everyone, which in this case includes the pilots, who are also members of families. Accountability, to Boeing, means fixing the failure once it has been identified.
 
 ### Ethical Analysis and Answer
 
