@@ -51,7 +51,7 @@ Reflecting on these incidents, several things could be done to prevent similar e
 
 ### Conclusion
 
-In conclusion, public safety is absolutely paramount; it is not optional in any case or for any excuse. The engineers who design these large-scale, complicated systems should be more aware of the influence of their creations and the problems and dangers they can cause. The deeper failure, however, was a failure of the system, which involved multiple parties, especially the company and the regulators. As future engineers, we must speak up when cost and safety conflict, and the next Boeing aircraft is a chance to get things right. We should remember that engineering ethics is not only theory; it has real-life consequences when it is taken lightly.
+In conclusion, public safety is absolutely important, and it is not optional in any case, or for any excuse. The engineers who design these large-scale, complicated systems should be more aware of the influence of their creations and the problems and dangers they can cause. The deeper failure this reveals, however, was a failure of the system of regulations and responsibilities, which involved multiple parties, especially the company and the regulators. As future engineers, we should speak up when anything challenges safety. We should always remember that engineering ethics is not only theory, and that it has real-life consequences when it is taken lightly.
 
 ### References
 
