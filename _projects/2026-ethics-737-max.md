@@ -35,7 +35,7 @@ To continue with the required analytical format, I propose the following for par
 
 ### Ethical Analysis and Answer
 
-The people affected by these incidents are first the passengers and pilots, who were directly involved, followed by the airlines, the victims' families, the FAA and shareholders, as well as the Boeing engineers and managers who made the decisions. The effects might carry into the future and influence manufacturing requirements and supply chains. ASME Canon 1, which holds public safety paramount, takes precedence over loyalty to the employer whenever lives depend on the design. So the answer is yes: the engineers should have refused to certify MCAS until these concerns were fixed.
+The people affected by these incidents are, most obviously, first the passengers and pilots. The airlines also took an obvious hit, as did the victims' families. The regulators (the FAA) and shareholders, as well as the Boeing engineers and managers who made the decisions, are also involved. The effects might carry into the future and influence manufacturing requirements and supply chains. ASME Canon 1, which holds public safety paramount, takes precedence over loyalty to the employer whenever lives depend on the design. So I believe the engineers should have refused to certify MCAS until these concerns were fixed.
 
 <img src="{{ site.baseurl }}/assets/images/737MAX-Ethiopian-ET-AVJ.jpg" alt="Ethiopian Airlines Boeing 737 MAX 8 ET-AVJ taking off" width="550">
 
