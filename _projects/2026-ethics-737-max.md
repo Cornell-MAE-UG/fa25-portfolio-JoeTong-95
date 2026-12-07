@@ -19,7 +19,7 @@ The aerospace industry is very competitive, and in order to keep up with Airbus,
 
 ### The Ethical Question
 
-These incidents revealed a lot of questions. Who checks a design? Who pays for the harm? And does the public have a say, either in the investigation or in the policy making going into the future? This essay focuses on one of them: should Boeing engineers have refused to certify MCAS, given its single sensor dependency, which introduces an obvious single point of failure, and given that the pilots were not told about it? I believe this matters because the engineers who signed off were also checking their own company's design for the FAA, and the passengers' lives depended on that check.
+These incidents revealed a lot of questions, such as who is responsible for checking a design and who pays for the harm. And does the public have a say, either in the investigation or in the policy making going into the future? This essay discusses one such key question: should Boeing engineers have refused to certify MCAS, given its single sensor dependency, which introduces an obvious single point of failure, and given that the pilots were not told about it?
 
 ### Key Facts and Assumptions
 
