@@ -19,7 +19,7 @@ The aerospace industry is very competitive, and in order to keep up with Airbus,
 
 ### The Ethical Question
 
-These incidents revealed a lot of questions, such as who is responsible for checking a design and who pays for the harm. And does the public have a say, either in the investigation or in the policy making going into the future? This essay discusses one such key question: should Boeing engineers have refused to certify MCAS, given its single sensor dependency, which introduces an obvious single point of failure, and given that the pilots were not told about it?
+These incidents revealed a lot of questions. wuch as who is responsible for checking design, and who pays for the harm? And does the public have a say, either in the investigation or in the policy making going into the future? This essay discusses around one such key questions: should Boeing engineers have refused to certify MCAS, given its single sensor dependency, which introduces an obvious single point of failure, and given that the pilots were not told about it?
 
 ### Key Facts and Assumptions
 
@@ -31,11 +31,11 @@ Upon reading about this system, I learned that MCAS fired again every few second
 
 ### What the Key Terms Mean
 
-To continue with the required analytical format, I propose the following for part of what key ethical terms mean to different parties. Safety, to Boeing, means meeting the standards agreed for these complex transportation designs. To the victims' families, it means acting as expected, with the least amount of predictable danger. In this case, since air travel is so common, it is difficult to argue that anyone on the victims' side could have predicted the incidents. Compliance, to Boeing, means meeting the written rules, and to the families, it means following what was agreed and designed to avoid as much danger as possible to everyone, which in this case includes the pilots, who are also members of families. Accountability, to Boeing, means fixing the failure once it has been identified.
+To continue on with the required analytical format, I propose the following for a part of what key ethical terms means to different parties. Safety, to Boeing, means meeting the standards agreed for these complex transportation designs. To the victims’ families, it means acting as expected to the least amount of predictable danger. In this case, since air travel is so common, it is difficult to argue that anyone on the victims’ side could have predicted the incidents. Compliance, to Boeing, means meeting the written rules, and to the families, it means following what's agreed that was designed to avoid as much danger as possible, which in this case includes the pilots, who are also members of families. Accountability, to Boeing, means fixing the failure once it has been identified.
 
 ### Ethical Analysis and Answer
 
-The people affected by these incidents are, most obviously, first the passengers and pilots. The airlines also took an obvious hit, as did the victims' families. The regulators (the FAA) and shareholders, as well as the Boeing engineers and managers who made the decisions, are also involved. The effects might carry into the future and influence manufacturing requirements and supply chains. ASME Canon 1, which holds public safety paramount, takes precedence over loyalty to the employer whenever lives depend on the design. So I believe the engineers should have refused to certify MCAS until these concerns were fixed.
+The people affected by these incidents are, most obviously, first the passengers and pilots.The airlines also took an obvious hit, as well as the victims’families. The regulators - the FAA - and shareholders, as well as the Boeing engineers and managers who made the decisions are also involved. The effects might carry into the future and influence manufacturing requirements and supply chains. ASME Canon 1, which holds public safety paramount, takes precedence over loyalty to the employer whenever lives depend on the design. So I believe the engineers should have refused to certify MCAS until these concerns were fixed.
 
 <img src="{{ site.baseurl }}/assets/images/737MAX-Ethiopian-ET-AVJ.jpg" alt="Ethiopian Airlines Boeing 737 MAX 8 ET-AVJ taking off" width="550">
 
