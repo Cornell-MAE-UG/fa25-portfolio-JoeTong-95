@@ -7,11 +7,17 @@ image: /assets/images/Sphero-PCB-top-annotated.png
 imagealt: Top side of the Sphero main board (v5.5F, 2013) with the main chips labeled
 ---
 
-<p><em>Top side of the Sphero main board (v5.5F, 2013), with the main chips labeled.</em></p>
+<style>.sphero-page + table, table { margin-bottom: 1.5em; } table th, table td { padding: 4px 16px 4px 0; vertical-align: top; }</style>
 
 ### My role
 
 I helped disassemble the charger and the Sphero body, and I looked at the electronics side of designs primarily. I investigated the primary ICs and discussed with teammates inferring different electronic parts' utility. I learned about the main ICs and proposed how the control loops are implemented.
+
+### Main board
+
+<img src="{{ site.baseurl }}/assets/images/Sphero-PCB-top-annotated.png" alt="Top side of the Sphero main board with the main chips labeled" width="100%">
+
+<p><em>Top side of the Sphero main board (v5.5F, 2013), with the main chips labeled.</em></p>
 
 ### Main chips
 
@@ -25,8 +31,8 @@ I helped disassemble the charger and the Sphero body, and I looked at the electr
 
 ### Control loop block diagram
 
-![Sphero control loop block diagram]({{ site.baseurl }}/assets/images/Sphero-control-block-diagram.png)
+<img src="{{ site.baseurl }}/assets/images/Sphero-control-block-diagram.png" alt="Sphero control loop block diagram" width="100%">
 
 ### Supporting parts
 
-![Board parts that support the loop]({{ site.baseurl }}/assets/images/Sphero-support-parts.png)
+<img src="{{ site.baseurl }}/assets/images/Sphero-support-parts.png" alt="Board parts that support the loop" width="100%">
